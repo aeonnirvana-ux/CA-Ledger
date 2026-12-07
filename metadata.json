@@ -1,0 +1,6 @@
+{
+  "name": "LedgerGuard CA",
+  "description": "Practice management, statutory compliance tracking, encrypted client document vault, and fee billing portal for Indian Chartered Accountant firms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
